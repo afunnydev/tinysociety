@@ -5,6 +5,7 @@ description: Discover essential tiny house maintenance checks to prevent leaks,
   rain damage, and dampness, covering roofs, seals, ventilation, and plumbing.
 slug: tiny-house-maintenance-checklist
 author: guest
+image: /img/essential-tiny-house-maintenance-checks-to-keep-rain-leaks-and-dampness-at-bay.jpg
 overlay: true
 date: 2026-12-07
 lastmod: 2026-12-07
